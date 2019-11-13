@@ -10,3 +10,5 @@ I'd recommend using the -o output option as redirection only works for svg files
 
 To give
 ![AdvWorks example](https://github.com/MichaelSScott/GraphDoc/blob/master/AWeg.png)
+
+Granted, not the most complex example but that's that basic procedure for drawing procedures.
