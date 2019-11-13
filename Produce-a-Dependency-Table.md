@@ -41,5 +41,5 @@ Select distinct * from [GraphDoc].[udf_cs_DepTable] ('dbo', 'uspGetBillOfMateria
 ```
 you will get
 
-![Example](/GraphDoc/AWeg.png)
+![Example](https://github.com/MichaelSScott/GraphDoc/blob/master/AWeg.png)
 
