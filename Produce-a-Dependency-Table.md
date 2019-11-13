@@ -43,3 +43,4 @@ you will get
 
 ![Example](https://github.com/MichaelSScott/GraphDoc/blob/master/AWeg1.png)
 
+It's a pretty simple structure so hopefully much of that is self-explanatory. The *srcdest* value indicates the CRUD usage of the table, so 1=Read, 2=Insert, 4=Update, 8=Delete, or any sum of those values. The *loc* value is the number of lines of code in procedure. It's used for info on the final diagram so the developer knows what they're getting into. 
