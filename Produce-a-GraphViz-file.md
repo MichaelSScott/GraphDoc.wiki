@@ -30,11 +30,11 @@ CREATE PROCEDURE [GraphDoc].[usp_cs_DrawDependencyGraph]
 	@description nvarchar(max) = NULL,
 	@codesample nvarchar(max) = NULL
 ```
---**@dep** is the dependency table from the earlier step. It has to be there of course. 
-**@FriendlyName** is optional. If blank then the procedure will just display 'GraphDoc' in its place.
-**@Direction** tells *dot* about the placement of nodes. For procedures I think it looks better left-to-right, and for Jobs top-to-bottom , but try it out.
-**@Overview** can be Y, N or H. *Y* will only show the top level procedure (i.e., the one you specified in the previous step). *N* will show much the same but without any framing. It's really used by the job graphing procedure and probably not so useful for procedures. *H* shows the complete call hierarchy from the top level down.
-**@collapse_nonlocal_db** if set to *Y* will not display the objects used on databases other than the one in which we are running. This is here because I had some remote databases with procedures that used ridiculous numbers of tables and the resulting diagram was way too big to be useful.
-**@Description** will be displayed top and bottom of the diagram.
+* **@dep** is the dependency table from the earlier step. It has to be there of course. 
+* **@FriendlyName** is optional. If blank then the procedure will just display 'GraphDoc' in its place.
+* **@Direction** tells *dot* about the placement of nodes. For procedures I think it looks better left-to-right, and for Jobs top-to-bottom , but try it out.
+* **@Overview** can be Y, N or H. *Y* will only show the top level procedure (i.e., the one you specified in the previous step). *N* will show much the same but without any framing. It's really used by the job graphing procedure and probably not so useful for procedures. *H* shows the complete call hierarchy from the top level down.
+* **@collapse_nonlocal_db** if set to *Y* will not display the objects used on databases other than the one in which we are running. This is here because I had some remote databases with procedures that used ridiculous numbers of tables and the resulting diagram was way too big to be useful.
+* **@Description** will be displayed top and bottom of the diagram.
 The remaining parameters are used by the job graphing procedure.
 
