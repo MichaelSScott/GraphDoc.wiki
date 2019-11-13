@@ -7,3 +7,6 @@ or
 dot -Tjpg uspGetBillOfMaterials.gv -o test.jpg
 ```
 I'd recommend using the -o output option as redirection only works for svg files in my experience.
+
+To give
+![AdvWorks example](https://github.com/MichaelSScott/GraphDoc/blob/master/AWeg.png)
