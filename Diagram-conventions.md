@@ -1,1 +1,1 @@
-![](https://github.com/MichaelSScott/GraphDoc/blob/master/conventions.svg)
+![Conventions](https://github.com/MichaelSScott/GraphDoc/blob/master/images/conventions.svg)
