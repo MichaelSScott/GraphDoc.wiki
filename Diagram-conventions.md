@@ -1,1 +1,1 @@
-![](https://github.com/MichaelSScott/GraphDoc/blob/master/conventions.pdf)
+![](https://github.com/MichaelSScott/GraphDoc/blob/master/conventions.svg)
